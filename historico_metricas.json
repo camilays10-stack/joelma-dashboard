@@ -1,87 +1,5 @@
 [
   {
-    "timestamp": "2026-08-16T09:59:59.233537",
-    "dados": {
-      "🎤 JOELMA": {
-        "spotify": 713506,
-        "deezer": 197307,
-        "youtube": 1790000,
-        "instagram": 5864066,
-        "tiktok": 2900000
-      },
-      "🤠 Wesley Safadão": {
-        "spotify": 9813112,
-        "deezer": 5004680,
-        "youtube": 12000000,
-        "instagram": 39963840,
-        "tiktok": 6200000
-      },
-      "👑 Simone Mendes": {
-        "spotify": 12720687,
-        "deezer": 1062903,
-        "youtube": 4730000,
-        "instagram": 40058739,
-        "tiktok": 17700000
-      },
-      "✈️  Xand Avião": {
-        "spotify": 7198010,
-        "deezer": 2333651,
-        "youtube": 0,
-        "instagram": 10075704,
-        "tiktok": 1300000
-      },
-      "☀️  Solange Almeida": {
-        "spotify": 1507526,
-        "deezer": 539228,
-        "youtube": 0,
-        "instagram": 9129987,
-        "tiktok": 1800000
-      },
-      "🌾 Ana Castela": {
-        "spotify": 12647334,
-        "deezer": 1380744,
-        "youtube": 8000000,
-        "instagram": 23600000,
-        "tiktok": 17200000
-      },
-      "🎶 Manu Bahtidão": {
-        "spotify": 3279663,
-        "deezer": 178688,
-        "youtube": 2500000,
-        "instagram": 5000000,
-        "tiktok": 3600000
-      },
-      "🌺 Fafá de Belém": {
-        "spotify": 1156551,
-        "deezer": 66146,
-        "youtube": 0,
-        "instagram": 1000000,
-        "tiktok": 0
-      },
-      "💎 Gaby Amarantos": {
-        "spotify": 448607,
-        "deezer": 180109,
-        "youtube": 0,
-        "instagram": 1000000,
-        "tiktok": 294800
-      },
-      "🎵 Viviane Batidão": {
-        "spotify": 388662,
-        "deezer": 25245,
-        "youtube": 0,
-        "instagram": 1000000,
-        "tiktok": 486200
-      },
-      "⭐ Zaynara": {
-        "spotify": 175863,
-        "deezer": 2996,
-        "youtube": 0,
-        "instagram": 478000,
-        "tiktok": 313200
-      }
-    }
-  },
-  {
     "timestamp": "2026-08-16T10:29:56.013033",
     "dados": {
       "🎤 JOELMA": {
@@ -81993,6 +81911,88 @@
       "⭐ Zaynara": {
         "spotify": 175863,
         "deezer": 3140,
+        "youtube": 0,
+        "instagram": 478000,
+        "tiktok": 311800
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-21T19:11:42.399107",
+    "dados": {
+      "🎤 JOELMA": {
+        "spotify": 713506,
+        "deezer": 198460,
+        "youtube": 1790000,
+        "instagram": 5864066,
+        "tiktok": 2900000
+      },
+      "🤠 Wesley Safadão": {
+        "spotify": 9813112,
+        "deezer": 5043900,
+        "youtube": 12000000,
+        "instagram": 39963840,
+        "tiktok": 6700000
+      },
+      "👑 Simone Mendes": {
+        "spotify": 12720687,
+        "deezer": 1103150,
+        "youtube": 4730000,
+        "instagram": 40058739,
+        "tiktok": 18300000
+      },
+      "✈️  Xand Avião": {
+        "spotify": 7198010,
+        "deezer": 2349631,
+        "youtube": 0,
+        "instagram": 10075704,
+        "tiktok": 1300000
+      },
+      "☀️  Solange Almeida": {
+        "spotify": 1507526,
+        "deezer": 541209,
+        "youtube": 0,
+        "instagram": 9129987,
+        "tiktok": 1800000
+      },
+      "🌾 Ana Castela": {
+        "spotify": 12647334,
+        "deezer": 1430550,
+        "youtube": 8000000,
+        "instagram": 23600000,
+        "tiktok": 18300000
+      },
+      "🎶 Manu Bahtidão": {
+        "spotify": 3279663,
+        "deezer": 180592,
+        "youtube": 2500000,
+        "instagram": 5000000,
+        "tiktok": 3700000
+      },
+      "🌺 Fafá de Belém": {
+        "spotify": 1156551,
+        "deezer": 67023,
+        "youtube": 0,
+        "instagram": 1000000,
+        "tiktok": 0
+      },
+      "💎 Gaby Amarantos": {
+        "spotify": 448607,
+        "deezer": 180566,
+        "youtube": 0,
+        "instagram": 1000000,
+        "tiktok": 294600
+      },
+      "🎵 Viviane Batidão": {
+        "spotify": 388662,
+        "deezer": 25540,
+        "youtube": 0,
+        "instagram": 1000000,
+        "tiktok": 497700
+      },
+      "⭐ Zaynara": {
+        "spotify": 175863,
+        "deezer": 3141,
         "youtube": 0,
         "instagram": 478000,
         "tiktok": 311800
